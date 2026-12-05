@@ -176,6 +176,24 @@ window.PORTFOLIO_DATA = {
       featured: true,
     },
     {
+      title: "Metabridge Trading Bot",
+      tags: ["FinTech", "Trading Automation", "React + FastAPI"],
+      period: "2026",
+      description:
+        "A multi-tenant, self-serve crypto trading bot: a customer signs up, links Telegram and " +
+        "their own encrypted Binance API key, and the bot trades on their behalf using an EMA " +
+        "crossover strategy with ATR-based risk sizing. Every account starts in a 7-day paper " +
+        "trial on Binance testnet, and live trading requires an explicit, logged disclosure.",
+      highlights: [
+        "EMA(20/50) crossover strategy with an ATR volatility filter and ATR-based position sizing instead of a fixed coin quantity",
+        "Telegram notifications on every entry, exit, and daily P&L summary",
+        "Trade-only API keys encrypted at rest; Paystack billing unlocks lifetime access with no subscription",
+      ],
+      link: "https://gidoty-mba-bot.vercel.app/",
+      linkLabel: "Visit site",
+      featured: true,
+    },
+    {
       title: "[UI/UX or Design Project]",
       tags: ["UI/UX", "Figma"],
       period: "[Year]",
@@ -210,6 +228,89 @@ window.PORTFOLIO_DATA = {
       ],
       link: "",
       featured: true,
+    },
+    {
+      title: "Journal Paper: FlareChain — Uncertainty-Aware Methane Verification",
+      tags: ["Journal Article", "Under Review", "Measurement (Elsevier)"],
+      period: "2026",
+      description:
+        "\"FlareChain: An Uncertainty-Aware Verification Engine for Measurement-Based Methane-" +
+        "Reduction Claims in Upstream Oil and Gas,\" submitted to Measurement (Elsevier). " +
+        "Introduces a blockchain-informed verification framework that quantifies and propagates " +
+        "measurement uncertainty in methane-reduction claims across upstream flaring operations — " +
+        "the research formalisation behind the live FlareChain prototype.",
+      highlights: ["Co-authored with Kwelle, S.", "Currently under review"],
+      link: "",
+    },
+    {
+      title: "Published Article: MRITRE — Auditing Upstream Methane Emissions",
+      tags: ["Published", "Koozakar Proceedings", "SPECTRA 2026"],
+      period: "2026",
+      description:
+        "\"MRITRE: Methane Reporting Integrity and Trend Robustness Engine — A Counterfactual " +
+        "Framework for Auditing Upstream Oil and Gas Emissions in Nigeria.\" Proposes a " +
+        "counterfactual-based audit engine for detecting anomalies and misreporting in upstream " +
+        "methane emissions data from Nigerian oil and gas operations. Presented at the SPECTRA " +
+        "2026 International Conference and published as an extended article in Koozakar " +
+        "Proceedings.",
+      highlights: [],
+      link: "",
+    },
+    {
+      title: "Conference Paper: Solving Nigeria's Molecular Routing Problem",
+      tags: ["Conference", "AI & Optimisation"],
+      period: "Nov 2026",
+      description:
+        "Presented \"Solving Nigeria's Molecular Routing Problem: An AI and Exergy Framework for " +
+        "Dynamic Allocation of Gas Streams Amid Competing Domestic, Export, and Industrial Claims\" " +
+        "at the NSChE 56th International Conference & Annual General Meeting, Port Harcourt.",
+      highlights: ["Full paper presentation, co-authored with Engr. Samuel Kwelle"],
+      link: "",
+    },
+    {
+      title: "Journal Paper: FlareHarvest — Agricultural Cold Chains as a Methane Sink",
+      tags: ["Journal Article", "With Editor", "Energy (Elsevier)"],
+      period: "2026",
+      description:
+        "\"FlareHarvest: How Much Flare Gas Can Agricultural Cold Chains Absorb? Sink Capacity, " +
+        "Net Methane Balance and Thermodynamic Verification at Nigerian Marginal Oil Fields.\" " +
+        "Quantifies the theoretical and practical absorption capacity of agricultural cold-chain " +
+        "infrastructure as a productive sink for associated gas at Nigerian marginal fields.",
+      highlights: [],
+      link: "",
+    },
+    {
+      title: "Journal Paper: Risk-Averse Modular LNG Refrigeration Design",
+      tags: ["Journal Article", "Submitted", "Gas Science and Engineering (Elsevier)"],
+      period: "2026",
+      description:
+        "\"The Price of Robustness in Modular LNG Refrigeration: Risk-Averse Design of Single " +
+        "Mixed Refrigerant and Nitrogen Expander Cycles for Variable Niger Delta Associated Gas.\" " +
+        "Evaluates risk-averse refrigeration cycle design strategies for modular LNG units " +
+        "operating on variable-composition Niger Delta associated gas streams.",
+      highlights: ["Co-authored with Fadoyeni, T. (first author)"],
+      link: "",
+    },
+    {
+      title: "Conference Delegate: Well Intervention Summit 2026",
+      tags: ["Delegate", "SPE"],
+      period: "2026",
+      description:
+        "Attended the Well Intervention Summit 2026, hosted by the Society of Petroleum Engineers " +
+        "(SPE) Port Harcourt Section 103.",
+      highlights: [],
+      link: "",
+    },
+    {
+      title: "Conference Delegate: 6th International Mid/Downstream Oil and Gas Conference",
+      tags: ["Delegate"],
+      period: "2023",
+      description:
+        "Attended the 6th International Mid/Downstream Oil and Gas Conference, hosted by the " +
+        "NLNG Centre for Gas, Refining & Petrochemical Engineering (University of Port Harcourt), " +
+        "NSChE, and World Bank ACE-CEFOR.",
+      highlights: [],
+      link: "",
     },
   ],
 

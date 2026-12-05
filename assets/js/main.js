@@ -16,6 +16,15 @@ function initMobileNav() {
   );
 }
 
+/** Shortens a description to one clean sentence (or ~150 chars) for the collapsed card view. */
+function briefText(text, limit = 150) {
+  if (!text) return "";
+  const cut = text.indexOf(". ");
+  if (cut !== -1 && cut + 1 <= limit) return text.slice(0, cut + 1);
+  if (text.length <= limit) return text;
+  return text.slice(0, limit).replace(/\s+\S*$/, "") + "…";
+}
+
 function cardTemplate(item) {
   const tags = (item.tags || []).map((t) => `<span class="tag">${t}</span>`).join("");
   const highlights = (item.highlights || []).length
@@ -24,18 +33,44 @@ function cardTemplate(item) {
   const link = item.link
     ? `<a class="card-link" href="${item.link}" target="_blank" rel="noopener">${item.linkLabel || "View more"} &rarr;</a>`
     : "";
+  const fullDesc = item.description || "";
+  const brief = briefText(fullDesc);
+  const hasMore = brief.length < fullDesc.length || (item.highlights || []).length > 0;
+  const toggle = hasMore
+    ? `<button class="card-expand-toggle" type="button" aria-expanded="false">Read more <span aria-hidden="true">+</span></button>`
+    : "";
+  const more = hasMore
+    ? `<div class="card-more"><p class="card-desc card-desc--full">${fullDesc}</p>${highlights}</div>`
+    : "";
   return `
-    <article class="card" data-tags="${(item.tags || []).join("|")}">
+    <article class="card${hasMore ? " is-expandable" : ""}" data-tags="${(item.tags || []).join("|")}">
       <div class="card-body">
         <div class="card-tags">${tags}</div>
         <h3>${item.title}</h3>
         ${item.period ? `<p class="card-period">${item.period}</p>` : ""}
-        <p class="card-desc">${item.description || ""}</p>
-        ${highlights}
+        <p class="card-desc card-desc--brief">${brief}</p>
+        ${more}
+        ${toggle}
       </div>
       ${link}
     </article>
   `;
+}
+
+/** Delegated so re-rendered grids (filters, featured toggle) don't need rebinding. */
+function initCardExpansion() {
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".card-expand-toggle");
+    if (!btn) return;
+    const card = btn.closest(".card");
+    if (!card) return;
+    const willOpen = !card.classList.contains("is-open");
+    card.classList.toggle("is-open", willOpen);
+    btn.setAttribute("aria-expanded", String(willOpen));
+    btn.innerHTML = willOpen
+      ? 'Show less <span aria-hidden="true">&minus;</span>'
+      : 'Read more <span aria-hidden="true">+</span>';
+  });
 }
 
 function renderCards(container, items) {
@@ -155,6 +190,7 @@ function initHomePage() {
 document.addEventListener("DOMContentLoaded", () => {
   initMobileNav();
   populateFooter();
+  initCardExpansion();
   const page = document.body.dataset.page;
   if (page === "home") initHomePage();
   else if (page) initCategoryPage(page);
