@@ -119,6 +119,44 @@ window.PORTFOLIO_DATA = {
       linkLabel: "Open live tool",
       featured: true,
     },
+    {
+      title: "FlareWitness",
+      tags: ["Satellite Monitoring", "Community Verification", "Next.js"],
+      period: "2026",
+      description:
+        "Open-source, public-interest software that lets Niger Delta residents check gas flare " +
+        "sites against three independent sources at once: public operator and regulator figures, " +
+        "VIIRS Nightfire satellite heat detections, and reports from trained community witnesses. " +
+        "Currently a prototype running on synthetic demo data, built under strict data-licensing " +
+        "and privacy rules.",
+      highlights: [
+        "Cross-references satellite detections, public operator figures, and community witness reports — every figure is a flagged estimate, never an accusation",
+        "Privacy-first by design: witness locations are never stored finer than site level (0.01°)",
+        "Hash-chained, tamper-evident evidence log with exportable PDF/zip packets, in English and Nigerian Pidgin",
+      ],
+      link: "https://flarewitness.vercel.app/",
+      linkLabel: "Visit demo site",
+      featured: true,
+    },
+    {
+      title: "Dark Flare Hunt",
+      tags: ["Satellite Monitoring", "Python", "Remote Sensing"],
+      period: "2026",
+      description:
+        "An open Python pipeline and web map testing 17 onshore Niger Delta gas flare sites " +
+        "against three years of real NASA FIRMS VIIRS night-heat data and Sentinel-2 daytime " +
+        "scenes, flagging sites that may have gone dark or started venting unburned methane. Every " +
+        "site-date gets one of five honest labels, including \"not assessable\" for cloud cover, " +
+        "with results cross-validated between the two satellite sources.",
+      highlights: [
+        "Found 1 genuine dark-flare candidate and 2 unvalidated methane-plume candidates across 17 sites — flagged for expert review, not presented as findings against any operator",
+        "VIIRS-vs-Sentinel-2 cross-validation: 90.3% hit rate when VIIRS detects heat, 87.9% overall agreement",
+        "Fully disclosed methodology, including bugs found and fixed after the first real data run",
+      ],
+      link: "https://gidoty.github.io/dark-flare-hunt/",
+      linkLabel: "Open live map",
+      featured: true,
+    },
   ],
 
   digital: [
