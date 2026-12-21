@@ -17,7 +17,7 @@ window.PORTFOLIO_DATA = {
   profile: {
     name: "Gideon Owhonda",
     title: "Scholar",
-    tagline: "Chemical Engineer | AI Educator | Cybersecurity Educator | Academic Researcher | Software Developer | Digital Consultant | Entrepreneur",
+    tagline: "Chemical Engineer | AI & SaaS | Director of Training & Dev. @Metabridge | Research Student | Software Developer | Digital Consultant | Entrepreneur",
     bio:
       "Gideon Owhonda is a Chemical Engineer, researcher, entrepreneur, and digital consultant based " +
       "in Port Harcourt, Nigeria. He holds a Master's degree in Chemical Engineering and works at the " +
