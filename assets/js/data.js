@@ -157,6 +157,24 @@ window.PORTFOLIO_DATA = {
       linkLabel: "Open live map",
       featured: true,
     },
+    {
+      title: "PalmTrue",
+      tags: ["Food Safety", "Computer Vision", "PWA"],
+      period: "2026",
+      description:
+        "An installable PWA that, paired with a low-cost TLC test kit and a printed colour card, " +
+        "screens palm oil on-site for Sudan IV — a banned carcinogenic dye sometimes used to redden " +
+        "palm oil — and returns Pass, Flag, Send to lab, or Retake. A screening tool only: it never " +
+        "issues certificates, and every positive must be confirmed by an accredited laboratory.",
+      highlights: [
+        "Computer-vision pipeline reads the test strip from a phone photo: marker-based perspective correction, Lab-colour-space calibration, and chroma-peak spot detection, in a pure analysis engine kept free of React and browser globals",
+        "Live camera quality gates (blur, exposure, glare, marker alignment) run in a Web Worker before a photo is accepted",
+        "Offline-first and installable, with SHA-256 tamper-evident records and a 99/100/100/100 Lighthouse score",
+      ],
+      link: "https://palmtrue.vercel.app/",
+      linkLabel: "Open live app",
+      featured: true,
+    },
   ],
 
   digital: [
